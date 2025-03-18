@@ -9,7 +9,7 @@
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|
 |Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.1.1</li><li>2023.1</li></ul>|2025-03-19|
 |Bernafon OasisNXT Custom|2025.1.1|2025-03-19|
-|Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2<li><li>2024.1.1</li></ul>|2025-03-19|
+|Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-03-19|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9|2025-03-19|
