@@ -2,5 +2,6 @@ Welcome to the Hearing-Aids-Fitting-Software-Update-Checkers wiki!
 
 Here you can find:
 
-* HowTo
+* How-To
+  * [Install custom variations of OasisNXT software](Cust_Bernafon)
 * [Versions](Versions)
