@@ -1,0 +1,30 @@
+|Software|Latest Checked Versions|Checked Date|
+|--------|--------------------|------------|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|10.0.1|2025-03-19|
+|Phonak Target Media|10.0.0|2025-03-19|
+|Phonak Target Sounds|10.0|2025-03-19|
+|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.7.0|2025-03-19|
+|Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.7.0|2025-03-19|
+|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.1.1</li><li>2024.2</li><li>2022.2.1</li></ul>|2025-03-19|
+|Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|
+|Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.1.1</li><li>2023.1</li></ul>|2025-03-19|
+|Bernafon OasisNXT Custom|2025.1.1|2025-03-19|
+|Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2<li><li>2024.1.1</li></ul>|2025-03-19|
+|Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|
+|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-03-19|
+|ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9|2025-03-19|
+|ReSound Pro-Counsel|1.45|2025-03-19|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-03-19|
+|Beltone Solus Pro|1.10|2025-03-19|
+|Beltone Solus|2.7|2025-03-19|
+|Beltone SelectaFit|4.2b|2025-03-19|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.0 Update 3</li><li>1.18</li></ul>|2025-03-19|
+|Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|
+|Interton CompuFit|4.4|2025-03-19|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.0.1262|2025-03-19|
+|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.12.0.1549|2025-03-19|
+|Audio Service Connexx|9.12.0.1550|2025-03-19|
+|A&M Connexx|9.12.0.1551|2025-03-19|
+|Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.8.6193.0|2025-03-19|
+|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2024.1 (4.0.10185.0)|2025-03-19|
+|Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|
