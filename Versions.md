@@ -5,7 +5,7 @@
 |Phonak Target Sounds|10.0|2025-03-19|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.7.0|2025-03-19|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.7.0|2025-03-19|
-|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.1.1</li><li>2024.2</li><li>2022.2.1</li></ul>|2025-03-19|
+|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.1.1</li><li>2024.2</li><li>2022.2.1</li><li>2022.1.0</li><li>2020.1</li></ul>|2025-03-20|
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|
 |Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.1.1</li><li>2023.1</li></ul>|2025-03-19|
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|2025.1.1|2025-03-19|
