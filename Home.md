@@ -4,4 +4,4 @@ Here you can find:
 
 * How-To
   * [Install custom variations of OasisNXT software](Cust_Bernafon)
-* [Versions](Versions)
+* [Latest Checked Versions](Versions) of supported software
