@@ -1,6 +1,6 @@
 |Software|Latest Checked Versions|Checked Date|
 |--------|--------------------|------------|
-|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|10.0.1|2025-03-19|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|10.1.1|2025-03-27|
 |Phonak Target Media|10.0.0|2025-03-19|
 |Phonak Target Sounds|10.0|2025-03-19|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.7.0|2025-03-19|
