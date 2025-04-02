@@ -29,3 +29,4 @@
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.8.6193.0|2025-03-19|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2024.1 (4.0.10185.0)|2025-03-19|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|
+|Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.0.10003.0|2025-04-02|
