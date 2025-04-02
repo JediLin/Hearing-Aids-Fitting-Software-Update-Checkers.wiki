@@ -30,3 +30,5 @@
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2024.1 (4.0.10185.0)|2025-03-19|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.0.10003.0|2025-04-02|
+|HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|
+|HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Firmware Upgrader|3.1.0.92|2025-04-02|
