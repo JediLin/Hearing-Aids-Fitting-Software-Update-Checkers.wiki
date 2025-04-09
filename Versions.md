@@ -25,7 +25,7 @@
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.0.1262|2025-03-19|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.0.1436|2025-04-05|
 |Audio Service Connexx|9.13.0.1420|2025-04-05|
-|A&M Connexx|9.12.0.1551|2025-03-19|
+|A&M Connexx|9.13.1.1488|2025-04-09|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.8.6193.0|2025-03-19|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.0 (5.0.10138.0)|2025-04-04|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|
