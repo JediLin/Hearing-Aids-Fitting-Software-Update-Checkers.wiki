@@ -3,8 +3,8 @@
 |Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|10.1.1|2025-03-27|
 |Phonak Target Media|10.1.0|2025-03-27|
 |Phonak Target Sounds|10.0|2025-03-19|
-|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.7.1|2025-04-14|
-|Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.7.1|2025-04-14|
+|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.7.1 (ES)</li><li>5.7.1 (GB)</li></ul>|2025-04-14|
+|Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|<ul><li>5.7.1 (ES)</li><li>5.7.1 (GB)</li></ul>|2025-04-14|
 |Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.1.1</li><li>2024.2</li><li>2022.2.1</li><li>2022.1.0</li><li>2020.1</li></ul>|2025-03-20|
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|
 |Oticon Genie Medical|2016.1|2025-03-20|
@@ -24,7 +24,7 @@
 |Interton CompuFit|4.4|2025-03-19|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.0.1262|2025-03-19|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.0.1436|2025-04-05|
-|Audio Service Connexx|9.13.0.1420|2025-04-05|
+|Audio Service Connexx|<ul><li>9.13.0.1420 (FR)</li><li>9.12.0.1550 (GB)</li></ul>|2025-04-05|
 |A&M Connexx|9.13.1.1488|2025-04-09|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.8.6193.0|2025-03-19|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.0 (5.0.10138.0)|2025-04-04|
