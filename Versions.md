@@ -12,14 +12,14 @@
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|2025.1.1|2025-03-19|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|
-|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-03-19|
+|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9|2025-03-19|
 |ReSound Pro-Counsel|1.45|2025-03-19|
-|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-03-19|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|
 |Beltone Solus Pro|1.10|2025-03-19|
 |Beltone Solus|2.7|2025-03-19|
 |Beltone SelectaFit|4.2b|2025-03-19|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.1.305.17 (manual)</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-03-19|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.1.305.17 (manual)</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|
 |Interton CompuFit|4.4|2025-03-19|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.0.1262|2025-03-19|
