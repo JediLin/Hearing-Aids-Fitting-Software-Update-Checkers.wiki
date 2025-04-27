@@ -1,6 +1,6 @@
 |Software|Latest Checked Versions|Checked Date|HIMSA Certified Data|
 |--------|-----------------------|------------|--------------------|
-|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|10.1.1|2025-03-27|10.1.2.3062 (2025-04-25)|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|10.1.1|2025-03-27|**_10.1.2.3062_** (2025-04-25)|
 |Phonak Target Media|10.1.0|2025-03-27|-|
 |Phonak Target Sounds|10.0|2025-03-19|-|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.7.1 (ES)</li><li>5.7.0 (GB)</li></ul>|2025-04-14|5.7.1 (2024-12-18)|
@@ -13,7 +13,7 @@
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|2025.1.1 (2025-03-20)|
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-04-17)|
-|ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9|2025-03-19|3.10.0.82 (2016-08-24)|
+|ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9|2025-03-19|**_3.10.0.82_** (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
 |Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-04-17)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
@@ -26,8 +26,8 @@
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.0.1436|2025-04-05|-|
 |Audio Service Connexx|<ul><li>9.13.0.1420 (FR)</li><li>9.12.0.1550 (GB)</li></ul>|2025-04-05|-|
 |A&M Connexx|9.13.1.1488|2025-04-09|-|
-|Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.8.6193.0|2025-03-19|4.9.6358 (2025-03-17)|
-|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.0 (5.0.10138.0)|2025-04-04|2025.0.10144.0 (2025-04-24)|
+|Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.8.6193.0|2025-03-19|**_4.9.6358_** (2025-03-17)|
+|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.0 (5.0.10138.0)|2025-04-04|**_2025.0.10144.0_** (2025-04-24)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.0.10003.0|2025-04-02|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
