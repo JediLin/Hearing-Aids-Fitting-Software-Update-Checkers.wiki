@@ -13,7 +13,7 @@
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|2025.1.1|2025-03-19|2025.1.1 (2025-03-20)|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|2025.1.1 (2025-03-20)|
-|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-04-17)|
+|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-05-05)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9|2025-03-19|**_3.10.0.82_** (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
 |Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-04-17)|
