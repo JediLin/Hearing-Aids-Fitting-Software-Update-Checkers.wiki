@@ -16,7 +16,7 @@
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-05-05)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9|2025-03-19|**_3.10.0.82_** (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
-|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.1.305.17 (manual)</li><li>2.1 Update 1</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-04-17)|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-05-05)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
 |Beltone SelectaFit|4.2b|2025-03-19|-|
