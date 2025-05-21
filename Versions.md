@@ -23,10 +23,10 @@
 |Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.1.305.17 (manual)</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-04-17)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.0.1262|2025-03-19|9.13.0.281 (2025-02-26)|
-|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.0.1436|2025-04-05|-|
-|Audio Service Connexx|<ul><li>9.13.0.1420 (ES, FR, TW)</li><li>9.12.0.1550 (GB)</li></ul>|2025-05-13|-|
-|A&M Connexx|9.13.1.1488|2025-04-09|-|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.5.1787|2025-05-21|9.13.5.290 (2025-05-21)|
+|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.5.1771|2025-05-21|-|
+|Audio Service Connexx|<ul><li>9.13.5.1770 (ES, FR, TW)</li><li>9.12.0.1550 (GB)</li></ul>|2025-05-21|-|
+|A&M Connexx|9.13.5.1769|2025-05-21|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.8.6193.0|2025-05-14|**_4.9.6362_** (2025-05-14)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.0 (5.0.10138.0)|2025-04-27|**_2025.0.10144.0_** (2025-04-24)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
