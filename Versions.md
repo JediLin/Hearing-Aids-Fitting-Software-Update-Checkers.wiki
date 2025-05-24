@@ -3,6 +3,8 @@
 |Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|10.1.2|2025-05-05|10.1.2.3062 (2025-04-25)|
 |Phonak Target Media|10.1.0|2025-03-27|-|
 |Phonak Target Sounds|10.0|2025-03-19|-|
+|Phonak iPFG Successware|2.6e|2025-05-24|-|
+|Phonak PFG|8.6c|2025-05-24|-|
 |Phonak Roger Upgrader|1.30|2025-05-05|-|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.8.0 (US, CA, FR, TW)</li><li>5.7.1 (ES)</li><li>5.7.0 (GB)</li></ul>|2025-05-14|5.8 (2025-04-29)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|<ul><li>5.7.1 (ES)</li><li>5.7.0 (GB, US, CA, FR, TW)</li></ul>|2025-05-15|**_5.8_** (2025-05-15)|
