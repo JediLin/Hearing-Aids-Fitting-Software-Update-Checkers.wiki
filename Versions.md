@@ -22,7 +22,7 @@
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
 |Beltone SelectaFit|4.2b|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.1.305.17 (manual)</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-04-20|2.1.305.17 (2025-04-17)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-06-03|2.1.305.17 (2025-04-17)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.5.1787|2025-05-21|9.13.5.290 (2025-05-21)|
