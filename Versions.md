@@ -1,7 +1,7 @@
 |Software|Latest Checked Versions|Checked Date|[HIMSA Certified](https://www.himsa.com/products/noahlink-wireless-2/certified-noahlink-wireless-modules/) Data|
 |--------|-----------------------|------------|--------------------|
-|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>11.0.0 (manual, not completed)</li><li>10.1.2</li></ul>|2025-07-04|11.0.0.3303 (2025-06-26)|
-|Phonak Target Media|<ul><li>11.0.0 (manual, not completed)</li><li>10.1.0</li></ul>|2025-07-04|-|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>11.0.0 (manual/partial)</li><li>10.1.2</li></ul>|2025-07-04|11.0.0.3303 (2025-06-26)|
+|Phonak Target Media|<ul><li>11.0.0 (manual/partial)</li><li>10.1.0</li></ul>|2025-07-04|-|
 |Phonak Target Sounds|10.0|2025-03-19|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
 |Phonak PFG|8.6c|2025-05-24|-|
@@ -29,7 +29,7 @@
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.5.1771|2025-05-21|-|
 |Audio Service Connexx|<ul><li>9.13.5.1770 (ES, FR, TW)</li><li>9.12.0.1550 (GB)</li></ul>|2025-05-21|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
-|Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6362 Revision 1|2025-05-23|4.9.6362 (2025-05-14)|
+|Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6362 Revision 2|2025-07-04|4.9.6362 (2025-05-14)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.0 (5.0.10138.0)|2025-04-27|**_2025.0.10144.0_** (2025-04-24)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.0.10003.0|2025-04-02|-|
