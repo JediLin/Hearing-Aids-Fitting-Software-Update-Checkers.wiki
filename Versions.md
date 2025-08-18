@@ -15,14 +15,14 @@
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|2025.1.1|2025-03-19|2025.1.1 (2025-03-20)|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|2025.1.1 (2025-03-20)|
-|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2.209.0 (manual)</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-07-15|2.2.209.0 (2025-07-11)|
+|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2.209.5 (manual)</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-18|2.2.209.5 (2025-08-13)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9<br>(_Note_: Aventa 3.x is included in Smart Fit)|2025-03-19|3.10.0.82 (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
-|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2.209.0 (manual)</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-07-15|2.2.209.0 (2025-07-11)|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2.209.5 (manual)</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-18|2.2.209.0 (2025-08-13)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
 |Beltone SelectaFit|4.2b|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2.209.0 (manual)</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-07-15|2.2.209.0 (2025-07-11)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2.209.5 (manual)</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-18|2.2.209.0 (2025-08-13)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.5.1814|2025-07-10|9.13.5.290 (2025-05-21)|
