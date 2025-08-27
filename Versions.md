@@ -25,7 +25,7 @@
 |Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|2.2.209.0 (2025-08-13)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.13.10.552 (GB, US, ES)</li><li>9.13.5.1814 (CA, FR, TW)</li></ul>|2025-08-25|9.13.5.290 (2025-05-21)|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.13.10.552 (GB, US, ES)</li><li>9.13.5.1814 (CA, FR, TW)</li></ul>|2025-08-25|9.13.10 (2025-08-25)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.5.1771|2025-05-21|-|
 |Audio Service Connexx|<ul><li>9.13.5.1770 (ES, FR, TW)</li><li>9.12.0.1550 (GB)</li></ul>|2025-05-21|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
