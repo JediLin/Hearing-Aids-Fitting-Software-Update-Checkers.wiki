@@ -31,7 +31,7 @@
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
 |Miracle-Ear Harmony II|9.13.5.1788|2025-08-29|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6362 Revision 2|2025-07-04|4.9.6362 (2025-05-14)|
-|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.0 (5.0.10138.0)|2025-04-27|**_2025.1.10194.0_** (2025-08-19)|
+|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.1 (6.0.10194.0)|2025-09-03|2025.1.10194.0 (2025-08-19)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.0.10003.0|2025-04-02|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
