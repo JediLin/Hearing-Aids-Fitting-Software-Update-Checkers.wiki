@@ -8,13 +8,13 @@
 |Phonak Roger Upgrader|1.31|2025-09-02|1.31 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2025-09-02)|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.8.0.29338|2025-06-08|5.8 (2025-04-29)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.8.0.28758|2025-06-08|5.8 (2025-05-15)|
-|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.1.1</li><li>2024.2</li><li>2022.2.1</li><li>2022.1.0</li><li>2020.1</li></ul>|2025-03-20|2025.2 (2025-09-04)|
+|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.1.1</li><li>2024.2</li><li>2022.2.1</li><li>2022.1.0</li><li>2020.1</li></ul>|2025-03-20|**_2025.2_** (2025-09-04)|
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
 |Oticon Genie Medical|2016.1|2025-03-20|2016.1 SP2 (2017-03-13)|
-|Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.1.1</li><li>2023.1</li></ul>|2025-03-19|2025.2 (2025-09-04)|
+|Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.1.1</li><li>2023.1</li></ul>|2025-03-19|**_2025.2_** (2025-09-04)|
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|2025.1.1|2025-03-19|2025.1.1 (2025-03-20)|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|2024.1.1 (2024-06-06)|
-|Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|2025.2 (2025-09-04)|
+|Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|**_2025.2_** (2025-09-04)|
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|2.2.209.5 (2025-08-13)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9<br>(_Note_: Aventa 3.x is included in Smart Fit)|2025-03-19|3.10.0.82 (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
