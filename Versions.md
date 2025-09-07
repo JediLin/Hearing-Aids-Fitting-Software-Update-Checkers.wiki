@@ -16,7 +16,7 @@
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|**_2025.2_** (2025-09-04)|
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|2.2.209.5 (2025-08-13)|
-|ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|2.9<br>(_Note_: Aventa 3.x is included in Smart Fit)|2025-03-19|3.10.0.82 (2016-08-24)|
+|ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|<ul><li>3.30.4.0 (included in Smart Fit 2.0, 2.1, 2.2)</li><li>3.29.8.0 (included in Smart Fit 1.18)</li><li>2.9</li></ul>|2025-03-19|3.10.0.82 (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
 |Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|2.2.209.0 (2025-08-13)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
