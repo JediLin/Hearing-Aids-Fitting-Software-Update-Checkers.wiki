@@ -1,6 +1,6 @@
 |Software|Latest Checked Versions|Checked Date|[HIMSA Certified](https://www.himsa.com/products/noahlink-wireless-2/certified-noahlink-wireless-modules/) Data|
 |--------|-----------------------|------------|--------------------|
-|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|11.0.0|2025-09-02|**_11.1.0.3472_** (2025-09-19)|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|11.1.0|2025-10-26|11.1.0.3472 (2025-09-19)|
 |Phonak Target Media|<ul><li>11.0.0 (manual/partial)</li><li>10.1.0</li></ul>|2025-07-04|-|
 |Phonak Target Sounds|10.0|2025-03-19|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
@@ -15,23 +15,23 @@
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|2025.1.1|2025-03-19|2025.1.1 (2025-03-20)|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.1.1</li><li>2024.1.1</li></ul>|2025-03-19|**_2025.2_** (2025-09-04)|
-|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|2.2.209.5 (2025-08-13)|
+|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|**_2.2.209.13_** (2025-10-25)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|<ul><li>3.30.4.0 (included in Smart Fit 2.0, 2.1, 2.2)</li><li>3.29.8.0 (included in Smart Fit 1.18)</li><li>2.9</li></ul>|2025-03-19|3.10.0.82 (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
-|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|2.2.209.0 (2025-08-13)|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|**_2.2.209.13_** (2025-10-25)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
 |Beltone SelectaFit|4.2b|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|2.2.209.0 (2025-08-13)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-08-24|**_2.2.209.13_** (2025-10-25)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.13.10.552 (GB, US, ES)</li><li>9.13.5.1814 (CA, FR, TW)</li></ul>|2025-08-25|9.13.10 (2025-08-25)|
-|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.5.1771|2025-05-21|-|
-|Audio Service Connexx|<ul><li>9.13.5.1770 (ES, FR, TW)</li><li>9.12.0.1550 (GB)</li></ul>|2025-05-21|-|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.10.552|2025-10-26|9.13.10 (2025-08-25)|
+|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.13.10.566|2025-10-26|-|
+|Audio Service Connexx|9.13.10.576|2025-10-26|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
-|Miracle-Ear Harmony II|9.13.5.1788|2025-08-29|-|
+|Miracle-Ear Harmony II|9.13.10.555|2025-10-26|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6362 Revision 2|2025-07-04|4.9.6362 (2025-05-14)|
-|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.1 (6.0.10194.0)|2025-09-03|2025.1.10194.0 (2025-08-19)|
+|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.1 (6.0.10194.0)|2025-09-03|**_2025.1.20210.0_** (2025-10-20)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.0.10003.0|2025-04-02|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
