@@ -21,9 +21,10 @@
 |Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2.209.13<li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2.209.13</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
+|Danavox XE BeMore|<ul><li>2.2.209.13 (manual)</li><li>2.2.209.5</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.0.766 (GB, US, CA, ES, FR)</li><li>9.13.10.552 (TW)</li>|2025-11-10|9.14.0.317 (2025-11-04)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>9.14.0.775 (GB, US, ES, FR)</li><li>9.13.10.566 (TW)</li></ul>|2025-11-10|-|
 |Audio Service Connexx|9.13.10.576|2025-10-26|-|
