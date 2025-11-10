@@ -15,13 +15,13 @@
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|2025.2|2025-11-04|2025.1.1 (2025-03-20)|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.2</li><li>2024.1.1</li></ul>|2025-03-19|2025.2 (2025-11-04)|
-|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2.209.13 (manual)</li><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-04|2.2.209.13 (2025-10-25)|
+|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2.209.13</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|<ul><li>3.30.4.0 (included in Smart Fit 2.0, 2.1, 2.2)</li><li>3.29.8.0 (included in Smart Fit 1.18)</li><li>2.9</li></ul>|2025-03-19|3.10.0.82 (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
-|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2.209.13<li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-20|2.2.209.13 (2025-10-25)|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2.209.13<li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2.209.13 (manual)</li><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-04|2.2.209.13 (2025-10-25)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2.209.13</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.0.766 (GB, US, CA, ES, FR)</li><li>9.13.10.552 (TW)</li>|2025-11-10|9.14.0.317 (2025-11-04)|
