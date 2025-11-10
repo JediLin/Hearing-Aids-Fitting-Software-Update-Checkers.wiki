@@ -18,14 +18,14 @@
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2.209.13 (manual)</li><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-04|2.2.209.13 (2025-10-25)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|<ul><li>3.30.4.0 (included in Smart Fit 2.0, 2.1, 2.2)</li><li>3.29.8.0 (included in Smart Fit 1.18)</li><li>2.9</li></ul>|2025-03-19|3.10.0.82 (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
-|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2.209.13 (manual)</li><li>2.2</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-04|2.2.209.13 (2025-10-25)|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.2.209.13<li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-04|2.2.209.13 (2025-10-25)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
 |Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.2.209.13 (manual)</li><li>2.2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-04|2.2.209.13 (2025-10-25)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.13.10.552|2025-10-26|9.13.10 (2025-08-25)|
-|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>9.13.10.566 (GB, ES, FR, TW)</li><li>9.13.5.1771 (US)</li></ul>|2025-10-26|-|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.0.766 (GB, US, CA, ES, FR)</li><li>9.13.10.552 (TW)</li>|2025-11-10|9.14.0.317 (2025-11-04)|
+|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>9.14.0.775 (GB, US, ES, FR)</li><li>9.13.10.566 (TW)</li></ul>|2025-10-26|-|
 |Audio Service Connexx|9.13.10.576|2025-10-26|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
 |Miracle-Ear Harmony II|9.13.10.555|2025-10-26|-|
