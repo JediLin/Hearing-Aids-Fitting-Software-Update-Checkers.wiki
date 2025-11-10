@@ -25,7 +25,7 @@
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.0.766 (GB, US, CA, ES, FR)</li><li>9.13.10.552 (TW)</li>|2025-11-10|9.14.0.317 (2025-11-04)|
-|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>9.14.0.775 (GB, US, ES, FR)</li><li>9.13.10.566 (TW)</li></ul>|2025-10-26|-|
+|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>9.14.0.775 (GB, US, ES, FR)</li><li>9.13.10.566 (TW)</li></ul>|2025-11-10|-|
 |Audio Service Connexx|9.13.10.576|2025-10-26|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
 |Miracle-Ear Harmony II|9.13.10.555|2025-10-26|-|
