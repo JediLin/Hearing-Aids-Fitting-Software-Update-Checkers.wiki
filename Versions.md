@@ -28,7 +28,7 @@
 |Danavox Danalogic|<ul><li>2.2.209.13 (manual)</li><li>2.2.209.5</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.0.766 (GB, US, CA, ES, FR)</li><li>9.13.10.552 (TW)</li>|2025-11-10|9.14.0.317 (2025-11-04)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>9.14.0.775 (GB, US, ES, FR)</li><li>9.13.10.566 (TW)</li></ul>|2025-11-10|-|
-|Audio Service Connexx|9.13.10.576|2025-10-26|-|
+|Audio Service Connexx|9.14.0.783|2025-11-11|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
 |Miracle-Ear Harmony II|9.13.10.555|2025-10-26|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6362 Revision 2|2025-07-04|4.9.6362 (2025-05-14)|
