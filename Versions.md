@@ -8,10 +8,10 @@
 |Phonak Roger Upgrader|1.31|2025-09-02|1.31 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2025-09-02)|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.8.0.29338|2025-06-08|5.8 (2025-04-29)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.8.0.28758|2025-06-08|5.8 (2025-05-15)|
-|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.2 (GB, CA, ES, FR, TW)<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1 (US)<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: v2020.1 (v9.3.116.0)</li><li>2022.1.0</li><li>2020.1</li></ul>|2025-11-04|2025.2 (2025-09-04)|
+|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.2 (GB, CA, ES, FR, TW)<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1 (US)<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: v2020.1 (v9.3.116.0)</li></ul>|2025-11-04|2025.2 (2025-09-04)|
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
 |Oticon Genie Medical|2016.1|2025-03-20|2016.1 SP2 (2017-03-13)|
-|Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.2 (Default, GB, CA, ES, FR, TW)</li><li>2025.1.1 (US)<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: v2020.1 (v9.3.116.0)</li></ul>|2025-11-04|2025.2 (2025-09-04)|
+|Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.2 (Default, GB, CA, ES, FR, TW)<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1 (US)<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: v2020.1 (v9.3.116.0)</li></ul>|2025-11-04|2025.2 (2025-09-04)|
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|2025.2|2025-11-04|2025.1.1 (2025-03-20)|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2</li><li>2024.1.1</li></ul>|2025-03-19|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.2</li><li>2024.1.1</li></ul>|2025-03-19|2025.2 (2025-11-04)|
