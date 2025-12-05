@@ -11,8 +11,8 @@
 |Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2025-11-17|2025.2 (2025-09-04)|
 |Oticon Genie|2017.1 (v27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
 |Oticon Genie Medical|2016.1 (v5.0.353.0)|2025-03-20|2016.1 SP2 (2017-03-13)|
-|Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.2 (Default, GB, CA, ES, FR, TW)<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1 (US)<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2025-11-11|2025.2 (2025-09-04)|
-|Bernafon OasisNXT [Custom](Cust_Bernafon)|<ul><li>2025.2 (Default, GB, CA, ES, FR, TW)<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1 (US)<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2025-11-11|2025.1.1 (2025-03-20)|
+|Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2025-12-05|2025.2 (2025-09-04)|
+|Bernafon OasisNXT [Custom](Cust_Bernafon)|<ul><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2025-12-05|2025.1.1 (2025-03-20)|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2025-11-11|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2025-11-11|2025.2 (2025-11-04)|
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.2.209.13</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|2.2.209.13 (2025-10-25)|
@@ -26,9 +26,9 @@
 |Interton CompuFit|4.4|2025-03-19|-|
 |Danavox XE BeMore|<ul><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-26|2.2.209.13 (2025-10-25)|
 |Danavox Danalogic|<ul><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2025-11-26|2.2.209.13 (2025-10-25)|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.0.766 (GB, US, CA, ES, FR)</li><li>9.13.10.552 (TW)</li>|2025-11-10|9.14.0.317 (2025-11-04)|
-|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>9.14.0.775 (GB, US, ES, FR)</li><li>9.13.10.566 (TW)</li></ul>|2025-11-10|-|
-|Audio Service Connexx|<ul><li>9.14.0.783 (GB, ES, FR)</li><li>9.13.10.576 (TW)</li></ul>|2025-11-11|-|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.14.0.766|2025-12-05|9.14.0.317 (2025-11-04)|
+|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.0.775|2025-12-05|-|
+|Audio Service Connexx|9.14.0.783|2025-12-05|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
 |Miracle-Ear Harmony II|<ul><li>9.14.0.768 (?)</li><li>9.13.10.555</li></ul>|2025-11-25|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|4.9.6362 (2025-05-14)|
