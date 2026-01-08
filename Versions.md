@@ -24,8 +24,8 @@
 |Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.3.334.0 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-10|**_2.3.334.0_** (2026-01-06)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
-|Danavox XE BeMore|<ul><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-26|2.2.209.13 (2025-10-25)|
-|Danavox Danalogic|<ul><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2025-11-26|2.2.209.13 (2025-10-25)|
+|Danavox XE BeMore|<ul><li>2.3.334.0 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2025-11-26|**_2.3.334.0_** (2026-01-06)|
+|Danavox Danalogic|<ul><li>2.3.334.0 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2025-11-26|**_2.3.334.0_** (2026-01-06)|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|9.14.0.766|2025-12-05|9.14.0.317 (2025-11-04)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.0.775|2025-12-05|-|
 |Audio Service Connexx|9.14.0.783|2025-12-05|-|
