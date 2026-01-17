@@ -37,4 +37,4 @@
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.0.10003.0|2025-04-02|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Firmware Upgrader|<ul><li>3.5.0.0</li><li>3.3.0.0</li><li>3.1.0.92</li><li>2.24</li></ul>|2025-07-03|-|
-|MedRx [Studio](https://medrx-diagnostics.com/products/studio-software)|1.3.2.8|2026-01-04|1.3 (2024-07-30)|
+|MedRx [Studio](https://medrx-diagnostics.com/products/studio-software)|1.3.2.9|2026-01-17|1.3 (2024-07-30)|
