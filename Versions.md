@@ -6,7 +6,7 @@
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
 |Phonak PFG|8.6c|2025-05-24|-|
 |Phonak Roger Upgrader|1.31|2025-09-02|1.31 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2025-09-02)|
-|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.8.0.29338|2025-06-08|**_5.9.1_** (2025-12-23)|
+|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.9.1.29959 (GB)</li><li>5.8.0.29338</li></ul>|2026-01-20|5.9.1 (2025-12-23)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.8.0.28758|2025-06-08|**_5.9.1_** (2026-01-09)|
 |Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2026.1 (2025-12-16)|
 |Oticon Genie|2017.1 (v27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
@@ -30,7 +30,7 @@
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.0.775|2025-12-05|-|
 |Audio Service Connexx|9.14.0.783|2025-12-05|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
-|Miracle-Ear Harmony II|<ul><li>9.14.0.768 (?)</li><li>9.13.10.555</li></ul>|2025-11-25|-|
+|Miracle-Ear Harmony II|9.14.0.768|2026-01-20|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|4.9.6362 (2025-05-14)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.1 (6.0.10210.0)|2025-11-03|**_2026.0.10082.0_** (2026-01-08)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
