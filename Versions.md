@@ -34,7 +34,7 @@
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|4.9.6362 (2025-05-14)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2025.1 (6.0.10210.0)|2025-11-03|**_2026.0.10082.0_** (2026-01-08)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
-|Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.0.10003.0|2025-04-02|-|
+|Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Firmware Upgrader|<ul><li>3.5.0.0</li><li>3.3.0.0</li><li>3.1.0.92</li><li>2.24</li></ul>|2025-07-03|-|
 |MedRx [Studio](https://medrx-diagnostics.com/products/studio-software)|1.3.2.9|2026-01-17|1.3 (2024-07-30)|
