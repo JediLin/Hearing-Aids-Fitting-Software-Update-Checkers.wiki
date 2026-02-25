@@ -1,7 +1,7 @@
 |Software|Latest Checked Versions|Checked Date|[HIMSA Certified](https://www.himsa.com/products/noahlink-wireless-2/certified-noahlink-wireless-modules/) Data|
 |--------|-----------------------|------------|--------------------|
 |Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>11.2.2 (manual)</li><li>11.1.1</li></ul>|2026-02-24|**_11.2.2_** (2026-02-23)|
-|Phonak Target Media|11.1.0|2025-12-03|-|
+|Phonak Target Media|<ul><li>11.2.0 (manual)</li><li>11.1.0</li></ul>|2026-02-25|-|
 |Phonak Target Sounds|10.0|2025-03-19|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
 |Phonak PFG|8.6c|2025-05-24|-|
@@ -32,7 +32,7 @@
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
 |Miracle-Ear Harmony II|9.14.0.768|2026-01-20|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|4.9.6362 (2025-05-14)|
-|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10082.0)|2026-01-28|**_2026.0.10110.0_** (2026-02-18)|
+|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|2026.0.10110.0 (2026-02-18)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
