@@ -26,7 +26,7 @@
 |Interton CompuFit|4.4|2025-03-19|-|
 |Danavox XE BeMore|<ul><li>2.3.334.0 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-01-09|**_2.3.334.38_** (2026-02-25)|
 |Danavox Danalogic|<ul><li>2.3.334.0 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2026-01-09|**_2.3.334.38_** (2026-02-25)|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.5.493 (GB, US, ES, FR)</li><li>9.14.0.766 (CA, TW)</li></ul>|2026-02-23|9.14.5.341 (2026-02-19)|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.5.493 (?)</li><li>9.14.0.766</li></ul>|2026-02-28|9.14.5.341 (2026-02-19)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.0.775|2025-12-05|-|
 |Audio Service Connexx|9.14.0.783|2025-12-05|-|
 |A&M Connexx|9.13.5.1769|2025-05-21|-|
