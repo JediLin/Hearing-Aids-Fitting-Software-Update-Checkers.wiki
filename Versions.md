@@ -21,11 +21,11 @@
 |Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.3.334.38 (manual)</li><li>2.2.209.13<li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-02-28|**_2.3.334.38_** (2026-02-25)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.3.334.0 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-01-09|**_2.3.334.38_** (2026-02-25)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.3.334.38 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-03|**_2.3.334.38_** (2026-02-25)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
-|Danavox XE BeMore|<ul><li>2.3.334.0 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-01-09|**_2.3.334.38_** (2026-02-25)|
-|Danavox Danalogic|<ul><li>2.3.334.0 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2026-01-09|**_2.3.334.38_** (2026-02-25)|
+|Danavox XE BeMore|<ul><li>2.3.334.38 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-03|**_2.3.334.38_** (2026-02-25)|
+|Danavox Danalogic|<ul><li>2.3.334.38 (manual)</li><li>2.2.209.13</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2026-03-03|**_2.3.334.38_** (2026-02-25)|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.5.493 (?)</li><li>9.14.0.766</li></ul>|2026-02-28|**_9.14.5.341_** (2026-02-19)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.0.775|2025-12-05|-|
 |Audio Service Connexx|9.14.0.783|2025-12-05|-|
