@@ -15,17 +15,17 @@
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2025.1.1 (2025-03-20)|
 |Sonic [ExpressFit Pro](https://www.sonici.com/professional-center/professional-support/software-download)|<ul><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2025-11-11|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2026.1 (2025-12-16)|
-|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.3.334.43 (manual)</li><li>2.3 Update 1</li><li>2.2 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-12|**_2.3.334.43_** (2026-03-24)|
+|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.3 Update 2</li><li>2.2 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-27|2.3.334.43 (2026-03-24)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|<ul><li>3.30.4.0 (included in Smart Fit 2.0, 2.1, 2.2)</li><li>3.29.8.0 (included in Smart Fit 1.18)</li><li>2.9</li></ul>|2025-03-19|3.10.0.82 (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
-|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.3.334.43 (manual)</li><li>2.3 Update 1</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-12|**_2.3.334.43_** (2026-03-24)|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.3 Update 2</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-27|2.3.334.43 (2026-03-24)|
 |Beltone Solus Pro|1.10|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.3.334.43 (manual)</li><li>2.3.334.38 (manual)</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-03|**_2.3.334.43_** (2026-03-24)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.3 Update 2</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-27|2.3.334.43 (2026-03-24)|
 |Interton Appraise|<ul><li>2.4</li><li>1.5</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
-|Danavox XE BeMore|<ul><li>2.3.334.43 (manual)</li><li>2.3 Update 1</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-12|**_2.3.334.43_** (2026-03-24)|
-|Danavox Danalogic|<ul><li>2.3.334.43 (manual)</li><li>2.3 Update 1</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2026-03-12|**_2.3.334.43_** (2026-03-24)|
+|Danavox XE BeMore|<ul><li>2.3 Update 2</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-27|2.3.334.43 (2026-03-24)|
+|Danavox Danalogic|<ul><li>2.3 Update 2</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2026-03-27|2.3.334.43 (2026-03-24)|
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.7.569 (GB, US, CA, ES, FR)</li><li>9.14.0.766 (TW)</li></ul>|2026-03-13|9.14.7 (2026-03-24)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.0.775|2025-12-05|-|
 |Audio Service Connexx|9.14.0.783|2025-12-05|-|
