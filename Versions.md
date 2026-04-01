@@ -29,7 +29,7 @@
 |Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.7.569 (GB, US, CA, ES, FR)</li><li>9.14.0.766 (TW)</li></ul>|2026-03-13|9.14.7 (2026-03-24)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.0.775|2025-12-05|-|
 |Audio Service Connexx|9.14.0.783|2025-12-05|-|
-|A&M Connexx|9.13.5.1769|2025-05-21|-|
+|A&M Connexx|9.14.7.615|2026-04-02|-|
 |Miracle-Ear Harmony II|9.14.0.768|2026-01-20|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|4.9.6362 (2025-05-14)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|2026.0.10110.0 (2026-02-18)|
