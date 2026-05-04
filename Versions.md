@@ -13,6 +13,7 @@
 |Oticon Genie Medical|2016.1 (v5.0.353.0)|2025-03-20|2016.1 SP2 (2017-03-13)|
 |Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2026.1 (2025-12-16)|
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2025.1.1 (2025-03-20)|
+|Sonic ExpressFit Pro|**_REMOVED_**|2026-05-04|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2026.1 (2025-12-16)|
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.3 Update 2</li><li>2.2 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-27|2.3.334.43 (2026-03-24)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|<ul><li>3.30.4.0 (included in Smart Fit 2.0, 2.1, 2.2)</li><li>3.29.8.0 (included in Smart Fit 1.18)</li><li>2.9</li></ul>|2025-03-19|3.10.0.82 (2016-08-24)|
@@ -34,6 +35,7 @@
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|**_2026.0.10120.0_** (2026-04-27)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|2023.1.10074.0 (2023-12-07)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
+|Audifon [Audifit](https://www.audifon.com/en/fitting/audifit/index.php)|**_NOT SUPPORTED_**|-|5.8.9 (2026-04-30)|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Firmware Upgrader|<ul><li>3.7.0.0</li><li>3.6.0.0</li><li>3.5.0.0</li><li>3.3.0.0</li><li>3.1.0.92</li><li>2.24</li></ul>|2026-04-28|-|
 |MedRx [Studio](https://medrx-diagnostics.com/products/studio-software)|1.3.2.9|2026-01-17|1.3 (2024-07-30)|
