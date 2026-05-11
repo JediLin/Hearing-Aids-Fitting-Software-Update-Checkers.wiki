@@ -1,6 +1,6 @@
 |Software|Latest Checked Versions|Checked Date|[HIMSA Certified](https://www.himsa.com/products/noahlink-wireless-2/certified-noahlink-wireless-modules/) Data|
 |--------|-----------------------|------------|--------------------|
-|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>11.2.3 (manual)</li><li>11.2.2</li></ul>|2026-05-01|**_11.2.3.4193_** (2026-04-30)|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>11.2.3 (GB, ES, FR, TW)</li><li>11.2.2 (US, CA)</li></ul>|2026-05-01|**_11.2.3.4193_** (2026-04-30)|
 |Phonak Target Media|11.2.0|2026-02-26|-|
 |Phonak Target Sounds|11.2|2026-02-26|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
