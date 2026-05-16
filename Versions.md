@@ -13,7 +13,7 @@
 |Oticon Genie Medical|2016.1 (v5.0.353.0)|2025-03-20|2016.1 SP2 (2017-03-13)|
 |Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2026.1 (2025-12-16)|
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2025.1.1 (2025-03-20)|
-|Sonic ExpressFit Pro|**_REMOVED_**|2026-05-04|2024.1.1 (2024-06-06)|
+|Sonic EXPRESSfit Pro|2024.2|2026-05-16|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|2026.1 (2025-12-16)|
 |ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.3 Update 2</li><li>2.2 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-03-27|2.3.334.43 (2026-03-24)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|<ul><li>3.30.4.0 (included in Smart Fit 2.0, 2.1, 2.2)</li><li>3.29.8.0 (included in Smart Fit 1.18)</li><li>2.9</li></ul>|2025-03-19|3.10.0.82 (2016-08-24)|
