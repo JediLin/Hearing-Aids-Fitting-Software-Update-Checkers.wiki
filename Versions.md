@@ -31,7 +31,7 @@
 |Audio Service Connexx|9.14.7.602|2026-04-20|-|
 |A&M Connexx|9.14.7.615|2026-04-02|-|
 |Miracle-Ear Harmony II|9.14.7.572|2026-04-07|-|
-|Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|4.9.6362 (2025-05-14)|
+|Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|**_4.10.6451_** (2026-06-18)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|**_2026.0.10120.0_** (2026-04-27)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|**_2026.0.10104.0_** (2026-06-01)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
