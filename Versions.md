@@ -26,11 +26,11 @@
 |Interton CompuFit|4.4|2025-03-19|-|
 |Danavox XE BeMore|<ul><li>2.3 Update 3</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li><li>1.18</li></ul>|2026-06-18|2.3.334.51 (2026-06-10)|
 |Danavox Danalogic|<ul><li>2.3 Update 3</li><li>2.2 Update 2</li><li>2.1 Update 2</li><li>2.0 Update 3</li></ul>|2026-06-18|2.3.334.51 (2026-06-10)|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.10.261 (US, CA, ES, TW)</li><li>9.14.7.569 (GB, FR)</li></ul>|2026-06-08|9.14.10.348 (2026-05-08)|
-|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.7.613|2026-04-20|-|
-|Audio Service Connexx|9.14.7.602|2026-04-20|-|
-|A&M Connexx|9.14.7.615|2026-04-02|-|
-|Miracle-Ear Harmony II|9.14.7.572|2026-04-07|-|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>m9.14.10.261/f9.14.10.348/d9.14.10.294 (US, CA, ES, TW)</li><li>m9.14.7.569/f9.14.7.344/d9.14.5.635 (GB, FR)</li></ul>|2026-06-08|9.14.10.348 (2026-05-08)|
+|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|m9.14.7.613/f9.14.7.344/d9.14.5.677|2026-04-20|-|
+|Audio Service Connexx|m9.14.7.602/f9.14.7.344/d9.14.5.695|2026-04-20|-|
+|A&M Connexx|m9.14.7.615/f9.14.7.344/d9.14.5.683|2026-04-02|-|
+|Miracle-Ear Harmony II|m9.14.7.572/f9.14.7.344/d9.14.5.638|2026-04-07|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|**_4.10.6451_** (2026-06-18)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|**_2026.0.10120.0_** (2026-04-27)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2023.1 (27.1.10074.0)|2025-03-19|**_2026.0.10104.0_** (2026-06-01)|
