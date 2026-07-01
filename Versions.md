@@ -30,7 +30,7 @@
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.7.613 (Connexx 9.14.7.344, RexFit 9.14.5.677)|2026-04-20|-|
 |Audio Service Connexx|9.14.7.602 (Connexx 9.14.7.344, AudioFit 9.14.5.695)|2026-04-20|-|
 |A&M Connexx|9.14.7.615 (Connexx 9.14.7.344, AMFit 9.14.5.683)|2026-04-02|-|
-|Miracle-Ear Harmony II|9.14.7.572 (Harmony II 9.14.7.344, MEData 9.14.5.638)|2026-04-07|-|
+|Miracle-Ear Harmony II|9.14.10.272 (Harmony II 9.14.10.348, MEData 9.14.10.304)|2026-07-02|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/)|4.9.6365 Revision 2|2025-11-12|**_4.10.6451_** (2026-06-18)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|**_2026.0.10120.0_** (2026-04-27)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2026 (28.0.10104.0)|2026-06-26|2026.0.10104.0 (2026-06-01)|
