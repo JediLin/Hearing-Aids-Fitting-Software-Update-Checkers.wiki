@@ -1,12 +1,12 @@
 |Software|Latest Checked Versions|Checked Date|[HIMSA Certified](https://www.himsa.com/products/noahlink-wireless-2/certified-noahlink-wireless-modules/) Data|
 |--------|-----------------------|------------|--------------------|
-|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>11.2.4 (TW)</li><li>11.2.2</li></ul>|2026-07-13|11.2.3.4193 (2026-04-30)|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>11.2.4 (ES, FR, TW)</li><li>11.2.2 (GB, US, CA)</li></ul>|2026-07-13|11.2.3.4193 (2026-04-30)|
 |Phonak Target Media|11.2.0|2026-02-26|-|
 |Phonak Target Sounds|11.2|2026-02-26|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
 |Phonak PFG|8.6c|2025-05-24|-|
 |Phonak Roger Upgrader|1.32|2026-06-16|1.32 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-06-16)|
-|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.9.1.29959|2026-02-18|**_5.10_** (2026-05-20)|
+|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.10.0.30262 (FR, TW)</li><li>5.9.1.29959 (GB, US, CA, ES)</li></ul>|2026-07-13|5.10 (2026-05-20)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.9.1.29120|2026-01-29|**_5.10_** (2026-05-20)|
 |Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2026.1<br>base: 2024.1.1 (v22.53.85.0)</li><li>2025.2<br>base: 2023.2 (v21.20.17.0)</li><li>2025.1.1<br>base: 2023.1 (v20.22.95.0)</li><li>2024.2<br>base: 2022.2.1 (v16.26.47.0)</li><li>2022.2.1<br>base: 2020.1 (v9.3.116.0)</li></ul>|2026-01-08|**_2026.2_** (2026-06-04)|
 |Oticon Genie|2017.1 (v27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
