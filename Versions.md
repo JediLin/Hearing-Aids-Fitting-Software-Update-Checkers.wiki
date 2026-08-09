@@ -33,7 +33,7 @@
 |Miracle-Ear Harmony II|9.14.10.272 (Harmony II 9.14.10.348, MEData 9.14.10.304)|2026-07-02|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/) and Coselgi [C-Tune II](https://www.coselgi.com/en/professionals/fitting-software/)|4.10.6454 Revision 1|2026-07-10|4.10.6451 (2026-06-18)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|**_2026.1.10132.0_** (2026-07-16)|
-|Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|2026 (28.0.10104.0)|2026-06-26|2026.0.10104.0 (2026-06-01)|
+|Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10104.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-09|2026.0.10104.0 (2026-06-01)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
 |Audifon [Audifit](https://www.audifon.com/en/fitting/audifit/index.php)|**_NOT SUPPORTED_**|-|5.8.9 (2026-04-30)|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
