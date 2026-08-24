@@ -1,13 +1,13 @@
 |Software|Latest Checked Versions|Checked Date|[HIMSA Certified](https://www.himsa.com/products/noahlink-wireless-2/certified-noahlink-wireless-modules/) Data|
 |--------|-----------------------|------------|--------------------|
-|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|11.2.4|2026-07-14|11.2.3.4193 (2026-04-30)|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>12.0.1 (US)</li><li>11.2.4 (GB, CA, ES, FR, TW)</li></ul>|2026-08-24|12.0.1 (2026-08-14)|
 |Phonak Target Media|11.2.0|2026-02-26|-|
 |Phonak Target Sounds|11.2|2026-02-26|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
 |Phonak PFG|8.6c|2025-05-24|-|
 |Phonak Roger Upgrader|1.32|2026-06-16|1.32 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-06-16)|
-|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.10.0.30262 (GB, US, CA, FR, TW)</li><li>5.9.1.29959 (ES)</li></ul>|2026-07-20|5.10 (2026-05-20)|
-|Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.10.0.29308|2026-07-28|5.10 (2026-05-20)|
+|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.10.0.30262 (GB, US, CA, FR, TW)</li><li>5.9.1.29959 (ES)</li></ul>|2026-07-20|**_5.10.1_** (2026-08-21)|
+|Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.10.0.29308|2026-07-28|**_5.10.1_** (2026-08-21)|
 |Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2026.2 (27.4.154.0) (FR, TW)<br>base: 2025.1 (24.22.56.0)</li><li>2026.1 (26.9.396.0)<br>base: 2024.1.1 (22.53.85.0)</li><li>2025.2 (25.21.155.0)<br>base: 2023.2 (21.20.17.0)</li><li>2025.1.1 (24.22.71.0)<br>base: 2023.1 (20.22.95.0)</li><li>2024.2 (23.24.14.0)<br>base: 2022.2.1 (16.26.47.0)</li><li>2022.2.1 (16.26.47.0)<br>base: 2020.1 (9.3.116.0)</li></ul>|2026-08-14|2026.2 (2026-06-04)|
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
 |Oticon Genie Medical|2016.1 (5.0.353.0)|2025-03-20|2016.1 SP2 (2017-03-13)|
@@ -15,25 +15,25 @@
 |Bernafon OasisNXT [Custom](Cust_Bernafon)|<ul><li>2026.1 (26.9.396.0)<br>base: 2024.1.1 (22.53.85.0)</li><li>2025.2 (25.21.155.0)<br>base: 2023.2 (21.20.17.0)</li><li>2025.1.1 (24.22.71.0)<br>base: 2023.1 (20.22.95.0)</li><li>2024.2 (23.24.14.0)<br>base: 2022.2.1 (16.26.47.0)</li><li>2022.2.1 (16.26.47.0)<br>base: 2020.1 (9.3.116.0)</li></ul>|2026-01-08|2025.1.1 (2025-03-20)|
 |Sonic EXPRESSfit Pro|2024.2 (23.24.14.0)|2026-05-16|2024.1.1 (2024-06-06)|
 |Philips [HearSuite](https://www.hearingsolutions.philips.com/for-professionals/hearsuite)|<ul><li>2026.2 (27.4.154.0)<br>base: 2025.1 (24.22.56.0)</li><li>2026.1 (26.9.396.0)<br>base: 2024.1.1 (22.53.85.0)</li><li>2025.2 (25.21.155.0)<br>base: 2023.2 (21.20.17.0)</li><li>2025.1.1 (24.22.71.0)<br>base: 2023.1 (20.22.95.0)</li><li>2024.2 (23.24.14.0)<br>base: 2022.2.1 (16.26.47.0)</li><li>2022.2.1 (16.26.47.0)<br>base: 2020.1 (9.3.116.0)</li></ul>|2026-08-18|2026.2 (2026-06-04)|
-|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-08-02|**_2.4.268.0_** (2026-07-30)|
+|ReSound [Smart Fit](https://pro.resound.com/en-us/products/resound/fsw-2)|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-08-02|**_2.4.270.0_** (2026-08-11)|
 |ReSound [Aventa](https://www.gnhearing.com/en/products/support-materials/fsw-support)|<ul><li>3.30.4.0 (included in Smart Fit 2.0~2.3)</li><li>3.29.8.0 (included in Smart Fit 1.18)</li><li>2.9 (2.95.7.1a)</li></ul>|2025-03-19|3.10.0.82 (2016-08-24)|
 |ReSound Pro-Counsel|1.45|2025-03-19|-|
-|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-08-02|**_2.4.268.0_** (2026-07-30)|
+|Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-08-02|**_2.4.270.0_** (2026-08-11)|
 |Beltone Solus Pro|<ul><li>1.30.6.0 (included in Solus Max 2.0~2.3)</li><li>1.29.6.0 (included in Solus Max 1.18)</li><li>1.10 (1.10.0.78)</li></ul>|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7 (2.70.14.2c)|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-08-02|**_2.4.268.0_** (2026-07-30)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-08-02|**_2.4.270.0_** (2026-08-11)|
 |Interton Appraise|<ul><li>2.30.3.0 (included in Fitting 2.0~2.3)</li><li>2.29.5.0 (included in Fitting 1.18)</li><li>2.4 (2.4.0.24)</li><li>1.5 (1.50.8.3)</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
-|Danavox XE BeMore|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-08-02|**_2.4.268.0_** (2026-07-30)|
-|Danavox Danalogic|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li></ul>|2026-08-02|**_2.4.268.0_** (2026-07-30)|
+|Danavox XE BeMore|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-08-02|**_2.4.270.0_** (2026-08-11)|
+|Danavox Danalogic|<ul><li>2.4.268.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li></ul>|2026-08-02|**_2.4.270.0_** (2026-08-11)|
 |Danavox Aventa|3.30.3.0 (included in Danalogic 2.0~2.3)|2026-08-02|-|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.10.261 (Connexx 9.14.10.348, SiFit 9.14.10.294) (GB, US, CA, ES, TW)</li><li>9.14.7.569 (Connexx 9.14.7.344, SiFit 9.14.5.635) (FR)</li></ul>|2026-07-14|9.14.10.348 (2026-05-08)|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>9.14.10.261 (Connexx 9.14.10.348, SiFit 9.14.10.294) (GB, US, CA, ES, TW)</li><li>9.14.7.569 (Connexx 9.14.7.344, SiFit 9.14.5.635) (FR)</li></ul>|2026-07-14|**_10.0.0.378_** (2026-08-17)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.7.613 (Connexx 9.14.7.344, RexFit 9.14.5.677)|2026-04-20|-|
 |Audio Service Connexx|9.14.7.602 (Connexx 9.14.7.344, AudioFit 9.14.5.695)|2026-04-20|-|
 |A&M Connexx|9.14.7.615 (Connexx 9.14.7.344, AMFit 9.14.5.683)|2026-04-02|-|
 |Miracle-Ear Harmony II|9.14.10.272 (Harmony II 9.14.10.348, MEData 9.14.10.304)|2026-07-02|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/) and Coselgi [C-Tune II](https://www.coselgi.com/en/professionals/fitting-software/)|4.10.6454 Revision 1|2026-07-10|4.10.6451 (2026-06-18)|
-|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|**_2026.1.10132.0_** (2026-07-16)|
+|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10110.0)|2026-02-25|<ul><li>**_2026.1.10175.0_** (2026-08-21)</li><li>**_2026.0.10124.0_** (2026-08-21)</li></ul>|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10104.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-09|2026.0.10104.0 (2026-06-01)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
 |Audifon [Audifit](https://www.audifon.com/en/fitting/audifit/index.php)|**_NOT SUPPORTED_**|-|5.8.9 (2026-04-30)|
