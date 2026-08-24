@@ -8,7 +8,7 @@
 |Phonak Roger Upgrader|1.32|2026-06-16|1.32 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-06-16)|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.10.0.30262 (GB, US, CA, FR, TW)</li><li>5.9.1.29959 (ES)</li></ul>|2026-07-20|**_5.10.1_** (2026-08-21)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.10.0.29308|2026-07-28|**_5.10.1_** (2026-08-21)|
-|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2026.2 (27.4.154.0) (FR, TW)<br>base: 2025.1 (24.22.56.0)</li><li>2026.1 (26.9.396.0)<br>base: 2024.1.1 (22.53.85.0)</li><li>2025.2 (25.21.155.0)<br>base: 2023.2 (21.20.17.0)</li><li>2025.1.1 (24.22.71.0)<br>base: 2023.1 (20.22.95.0)</li><li>2024.2 (23.24.14.0)<br>base: 2022.2.1 (16.26.47.0)</li><li>2022.2.1 (16.26.47.0)<br>base: 2020.1 (9.3.116.0)</li></ul>|2026-08-14|2026.2 (2026-06-04)|
+|Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2026.2 (27.4.154.0) (FR, TW)<br>base: 2025.1 (24.22.56.0)</li><li>2026.1 (26.9.396.0)<br>base: 2024.1.1 (22.53.85.0)</li><li>2025.2 (25.21.155.0)<br>base: 2023.2 (21.20.17.0)</li><li>2025.1.1 (24.22.71.0)<br>base: 2023.1 (20.22.95.0)</li><li>2024.2 (23.24.14.0)<br>base: 2022.2.1 (16.26.47.0)</li><li>2022.2.1 (16.26.47.0)<br>base: 2020.1 (9.3.116.0)</li></ul>|2026-08-14|**_2026.2.1_** (2026-08-24)|
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
 |Oticon Genie Medical|2016.1 (5.0.353.0)|2025-03-20|2016.1 SP2 (2017-03-13)|
 |Bernafon [OasisNXT](https://www.bernafon.com/for-professionals/fitting-software)|<ul><li>2026.1 (26.9.396.0)<br>base: 2024.1.1 (22.53.85.0)</li><li>2025.2 (25.21.155.0)<br>base: 2023.2 (21.20.17.0)</li><li>2025.1.1 (24.22.71.0)<br>base: 2023.1 (20.22.95.0)</li><li>2024.2 (23.24.14.0)<br>base: 2022.2.1 (16.26.47.0)</li><li>2022.2.1 (16.26.47.0)<br>base: 2020.1 (9.3.116.0)</li></ul>|2026-01-08|**_2026.2_** (2026-06-04)|
@@ -34,7 +34,7 @@
 |Miracle-Ear Harmony II|9.14.10.272 (Harmony II 9.14.10.348, MEData 9.14.10.304)|2026-07-02|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/) and Coselgi [C-Tune II](https://www.coselgi.com/en/professionals/fitting-software/)|4.10.6454 Revision 1|2026-07-10|4.10.6451 (2026-06-18)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|2026.0 (7.0.10124.0)|2026-08-24|<ul><li>**_2026.1.10175.0_** (2026-08-21)</li><li>2026.0.10124.0 (2026-08-21)</li></ul>|
-|Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10106.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-25|2026.0.10104.0 (2026-06-01)|
+|Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10106.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-25|2026.0.10106.0 (2026-08-24)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
 |Audifon [Audifit](https://www.audifon.com/en/fitting/audifit/index.php)|**_NOT SUPPORTED_**|-|5.8.9 (2026-04-30)|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
