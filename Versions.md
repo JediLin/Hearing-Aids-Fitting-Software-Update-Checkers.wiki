@@ -6,7 +6,7 @@
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
 |Phonak PFG|8.6c|2025-05-24|-|
 |Phonak Roger Upgrader|1.32|2026-06-16|1.32 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-06-16)|
-|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.10.0.30262 (GB, US, CA, FR, TW)</li><li>5.9.1.29959 (ES)</li></ul>|2026-07-20|**_5.10.1_** (2026-08-21)|
+|Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|<ul><li>5.10.1.30542 (GB, FR, TW)</li><li>5.10.0.30262 (US, CA)</li><li>5.9.1.29959 (ES)</li></ul>|2026-08-25|5.10.1 (2026-08-21)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.10.0.29308|2026-07-28|**_5.10.1_** (2026-08-21)|
 |Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2026.2 (27.4.154.0) (FR, TW)<br>base: 2025.1 (24.22.56.0)</li><li>2026.1 (26.9.396.0)<br>base: 2024.1.1 (22.53.85.0)</li><li>2025.2 (25.21.155.0)<br>base: 2023.2 (21.20.17.0)</li><li>2025.1.1 (24.22.71.0)<br>base: 2023.1 (20.22.95.0)</li><li>2024.2 (23.24.14.0)<br>base: 2022.2.1 (16.26.47.0)</li><li>2022.2.1 (16.26.47.0)<br>base: 2020.1 (9.3.116.0)</li></ul>|2026-08-14|**_2026.2.1_** (2026-08-24)|
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
