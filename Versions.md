@@ -1,8 +1,8 @@
 |Software|Latest Checked Versions|Checked Date|[HIMSA Certified](https://www.himsa.com/products/noahlink-wireless-2/certified-noahlink-wireless-modules/) Data|
 |--------|-----------------------|------------|--------------------|
 |Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|<ul><li>12.0.1 (US)</li><li>11.2.4 (GB, CA, ES, FR, TW)</li></ul>|2026-08-24|12.0.1 (2026-08-14)|
-|Phonak Target Media|<ul><li>12.0.0 (manual)</li><li>11.2.0</li></ul>|2026-08-25|-|
-|Phonak Target Sounds|<ul><li>12.0 (manual)</li><li>11.2</li></ul>|2026-08-25|-|
+|Phonak Target Media|<ul><li>12.0.0 (manual) (US)</li><li>11.2.0</li></ul>|2026-08-25|-|
+|Phonak Target Sounds|<ul><li>12.0 (manual) (US)</li><li>11.2</li></ul>|2026-08-25|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
 |Phonak PFG|8.6c|2025-05-24|-|
 |Phonak Roger Upgrader|1.32|2026-06-16|1.32 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-06-16)|
