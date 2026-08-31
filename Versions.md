@@ -37,6 +37,6 @@
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10106.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-25|2026.0.10106.0 (2026-08-24)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
 |Audifon [Audifit](https://www.audifon.com/en/fitting/audifit/index.php)|**_NOT SUPPORTED_**|-|5.8.9 (2026-04-30)|
-|HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.0|2025-04-02|-|
+|HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.2|2026-08-31|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Firmware Upgrader|<ul><li>3.7.0.0</li><li>3.6.0.0</li><li>3.5.0.0</li><li>3.3.0.0</li><li>3.1.0.92</li><li>2.24</li></ul>|2026-04-28|-|
 |MedRx [Studio](https://medrx-diagnostics.com/products/studio-software)|1.3.2.9|2026-01-17|1.3 (2024-07-30)|
