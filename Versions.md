@@ -27,7 +27,7 @@
 |Danavox XE BeMore|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-09-24|2.4.277.0 (2026-09-14)|
 |Danavox Danalogic|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li></ul>|2026-09-24|2.4.277.0 (2026-09-14)|
 |Danavox Aventa|3.30.3.0 (included in Danalogic 2.0~2.3)|2026-08-02|-|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>10.0.0.911 (Connexx 10.0.0.378, SiFit 10.0.0.1653) (GB, US, CA, ES)</li><li>9.14.10.261 (Connexx 9.14.10.348, SiFit 9.14.10.294) (TW)</li><li>9.14.7.569 (Connexx 9.14.7.344, SiFit 9.14.5.635) (FR)</li></ul>|2026-09-22|10.0.0.378 (2026-08-17)|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>10.0.0.911 (Connexx 10.0.0.378, SiFit 10.0.0.1653) (GB, US, CA, ES, FR)</li><li>9.14.10.261 (Connexx 9.14.10.348, SiFit 9.14.10.294) (TW)</li></ul>|2026-10-09|10.0.0.378 (2026-08-17)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|9.14.7.613 (Connexx 9.14.7.344, RexFit 9.14.5.677)|2026-04-20|-|
 |Audio Service Connexx|9.14.7.602 (Connexx 9.14.7.344, AudioFit 9.14.5.695)|2026-04-20|-|
 |A&M Connexx|9.14.7.615 (Connexx 9.14.7.344, AMFit 9.14.5.683)|2026-04-02|-|
