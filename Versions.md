@@ -7,7 +7,7 @@
 |Phonak PFG|8.6c|2025-05-24|-|
 |Phonak Roger Upgrader|1.32|2026-06-16|1.32 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-06-16)|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.10.1.30542|2026-09-15|5.10.1 (2026-08-21)|
-|Unitron (Vista) Aura:fit, Aura:fit Relate, Aura:fit AudioNova|**_NOT SUPPORTED_**|-|5.10.1 (2026-08-25)|
+|Unitron (Vista)<ul><li>Aura:fit</li><li>Aura:fit Relate</li><li>Aura:fit AudioNova</li></ul>|**_NOT SUPPORTED_**|-|5.10.1 (2026-08-25)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.10.1.29493|2026-09-03|5.10.1 (2026-08-21)|
 |Oticon [Genie 2](https://www.oticon.com/professionals/tools-and-support/fitting)|<ul><li>2026.2.1 (27.4.197.0)<br>base: 2025.1 (24.22.56.0)</li><li>2026.1 (26.9.396.0)<br>base: 2024.1.1 (22.53.85.0)</li><li>2025.2 (25.21.155.0)<br>base: 2023.2 (21.20.17.0)</li><li>2025.1.1 (24.22.71.0)<br>base: 2023.1 (20.22.95.0)</li><li>2024.2 (23.24.14.0)<br>base: 2022.2.1 (16.26.47.0)</li><li>2022.2.1 (16.26.47.0)<br>base: 2020.1 (9.3.116.0)</li></ul>|2026-08-28|2026.2.1 (2026-08-24)|
 |Oticon Genie|2017.1 (27.0.40.29)|2025-03-19|2017.1 (2017-05-23)|
