@@ -37,7 +37,7 @@
 |A&M Connexx|9.14.7.615 (Connexx 9.14.7.344, AMFit 9.14.5.683)|2026-04-02|-|
 |Miracle-Ear Harmony II|9.14.10.272 (Harmony II 9.14.10.348, MEData 9.14.10.304)|2026-07-02|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/) and Coselgi [C-Tune II](https://www.coselgi.com/en/professionals/fitting-software/)|4.10.6454 Revision 1|2026-07-10|4.10.6451 (2026-06-18)|
-|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|<ul><li>2026.1 (8.0.10175.0)</li><li>2026.0 (7.0.10124.0)</li></ul>|2026-10-03|**_2026.1.10185.0_** (2026-10-05)|
+|Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|<ul><li>2026.1 (8.0.10186.0)</li><li>2026.0 (7.0.10124.0)</li></ul>|2026-10-20|2026.1.10186.0 (2026-10-19)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10106.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-25|2026.0.10106.0 (2026-08-24)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
 |Audifon [Audifit](https://www.audifon.com/en/fitting/audifit/index.php)|**_NOT SUPPORTED_**|-|5.8.9 (2026-04-30)|
