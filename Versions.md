@@ -35,7 +35,7 @@
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>10.0.5.830 (Connexx 10.0.5.37, RexFit 10.0.5.959) (US, ES)</li><li>9.14.7.613 (Connexx 9.14.7.344, RexFit 9.14.5.677) (GB, FR, TW)</li></ul>|2026-10-27|-|
 |Audio Service Connexx|<ul><li>10.0.5.796 (Connexx 10.0.5.37, AudioFit 10.0.5.933) (GB, ES)</li><li>9.14.7.602 (Connexx 9.14.7.344, AudioFit 9.14.5.695) (FR, TW)</li></ul>|2026-10-27|-|
 |A&M Connexx|10.0.5.774 (Connexx 10.0.5.37, AMFit 10.0.5.926)|2026-10-27|-|
-|Miracle-Ear Harmony II|<br>9.14.10.316 (Harmony II 9.14.10.348, MEData 9.14.11.363)|2026-11-02|-|
+|Miracle-Ear Harmony II|9.14.10.316 (Harmony II 9.14.10.348, MEData 9.14.11.363)|2026-11-02|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/) and Coselgi [C-Tune II](https://www.coselgi.com/en/professionals/fitting-software/)|4.10.6454 Revision 1|2026-07-10|4.10.6451 (2026-06-18)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|<ul><li>2026.1 (8.0.10186.0)</li><li>2026.0 (7.0.10124.0)</li></ul>|2026-10-20|2026.1.10186.0 (2026-10-19)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10106.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-25|2026.0.10106.0 (2026-08-24)|
