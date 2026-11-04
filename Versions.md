@@ -25,7 +25,7 @@
 |Beltone [Solus Max](https://www.gnhearing.com/en/products/beltone/fsw-2)|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-09-24|2.4.277.0 (2026-09-14)|
 |Beltone Solus Pro|<ul><li>1.30.6.0 (included in Solus Max 2.0~2.3)</li><li>1.29.6.0 (included in Solus Max 1.18)</li><li>1.10 (1.10.0.78)</li></ul>|2025-03-19|1.10.0.78 (2016-08-30)|
 |Beltone Solus|2.7 (2.70.14.2c)|2025-03-19|-|
-|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.4.277.0 (manual)</li><li>2.4.270.0 (manual)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-09-16|**_2.4.277.0_** (2026-09-14)|
+|Interton [Fitting](https://www.interton.com/en/professionals/hearing-aid-fitting)|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-11-04|2.4.277.0 (2026-09-14)|
 |Interton Appraise|<ul><li>2.30.3.0 (included in Fitting 2.0~2.3)</li><li>2.29.5.0 (included in Fitting 1.18)</li><li>2.4 (2.4.0.24)</li><li>1.5 (1.50.8.3)</li></ul>|2025-03-19|2.4 (2016-04-20)|
 |Interton CompuFit|4.4|2025-03-19|-|
 |Danavox XE BeMore|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-09-24|2.4.277.0 (2026-09-14)|
