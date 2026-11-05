@@ -31,9 +31,9 @@
 |Danavox XE BeMore|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-09-24|2.4.277.0 (2026-09-14)|
 |Danavox Danalogic|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li></ul>|2026-09-24|2.4.277.0 (2026-09-14)|
 |Danavox Aventa|3.30.3.0 (included in Danalogic 2.0~2.3)|2026-08-02|-|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|<ul><li>10.0.5.811 (Connexx 10.0.5.37, SiFit 10.0.5.937) (GB, US, CA, ES, FR)</li><li>9.14.10.261 (Connexx 9.14.10.348, SiFit 9.14.10.294) (TW)</li></ul>|2026-10-27|10.0.0.378 (2026-08-17)|
-|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>10.0.5.830 (Connexx 10.0.5.37, RexFit 10.0.5.959) (US, ES)</li><li>9.14.7.613 (Connexx 9.14.7.344, RexFit 9.14.5.677) (GB, FR, TW)</li></ul>|2026-10-27|-|
-|Audio Service Connexx|<ul><li>10.0.5.796 (Connexx 10.0.5.37, AudioFit 10.0.5.933) (GB, ES)</li><li>9.14.7.602 (Connexx 9.14.7.344, AudioFit 9.14.5.695) (FR, TW)</li></ul>|2026-10-27|-|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|10.0.5.811 (Connexx 10.0.5.37, SiFit 10.0.5.937)|2026-11-05|10.0.0.378 (2026-08-17)|
+|Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>10.0.5.830 (Connexx 10.0.5.37, RexFit 10.0.5.959) (GB, US, ES, TW)</li><li>9.14.7.613 (Connexx 9.14.7.344, RexFit 9.14.5.677) (FR)</li></ul>|2026-11-05|-|
+|Audio Service Connexx|<ul><li>10.0.5.796 (Connexx 10.0.5.37, AudioFit 10.0.5.933) (GB, ES, TW)</li><li>9.14.7.602 (Connexx 9.14.7.344, AudioFit 9.14.5.695) (FR)</li></ul>|2026-11-05|-|
 |A&M Connexx|10.0.5.774 (Connexx 10.0.5.37, AMFit 10.0.5.926)|2026-10-27|-|
 |Miracle-Ear Harmony II|9.14.10.316 (Harmony II 9.14.10.348, MEData 9.14.11.363)|2026-11-02|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/) and Coselgi [C-Tune II](https://www.coselgi.com/en/professionals/fitting-software/)|4.10.6454 Revision 1|2026-07-10|4.10.6451 (2026-06-18)|
