@@ -1,4 +1,4 @@
-# How-To: Install custom variations of Aura:fit software
+# How-To: Switch Unitron TrueFit software into custom variations of Aura:fit
 
 1. Get and install Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)
 2. Make sure you close TrueFit completely (check system tray too!)
