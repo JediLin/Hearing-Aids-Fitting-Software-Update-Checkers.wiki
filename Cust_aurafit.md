@@ -7,8 +7,8 @@
 5. Locate `appDistributor` attribute in the `appSettings` tag (XPath: `/configuration/appSettings/@appDistributor`) which should have default value `Unitron`; a screenshot with XML Notepad for example:<br><img width="746" height="617" alt="image" src="https://github.com/user-attachments/assets/bf973fca-8802-48af-a5c6-e003d1383cdf" />
 6. Modify its value as needed (see table below) and save, that's it:
 
-|Value of `appDistributor`|Variation|
-|-------------------------|---------|
+|Value of `appDistributor` attribute|Variation|
+|-----------------------------------|---------|
 |Unitron|Unitron TrueFit|
 |AudioNova|Aura:fit AudioNova|
 |UnitronGenericPL|Vista Aura:fit|
