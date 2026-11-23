@@ -5,7 +5,7 @@
 |Phonak Target Sounds|12.0|2026-10-19|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
 |Phonak PFG|8.6c|2025-05-24|-|
-|Phonak Roger Upgrader|1.32|2026-06-16|1.32 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-06-16)|
+|Phonak Roger Upgrader|1.33|2026-11-23|1.33 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-11-23)|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.10.1.30542|2026-09-15|**_5.11.0_** (2026-11-09)|
 |Unitron (Vista) Aura:fit|Please refer to [How-To document](Cust_aurafit)|-|5.11.0 (2026-11-09)|
 |Unitron Aura:fit Relate|Please refer to [How-To document](Cust_aurafit)|-|5.10.1 (2026-08-25)|
