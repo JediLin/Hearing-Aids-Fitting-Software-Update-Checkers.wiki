@@ -8,7 +8,7 @@
 |Phonak Roger Upgrader|1.33|2026-11-23|1.33 via [Phonak Roger Online Tools](https://www.phonak.com/en-int/hearing-devices/microphones/roger-upgrader) (2026-11-23)|
 |Unitron [TrueFit](https://www.unitron.com/global/en_us/professionals/truefit.html)|5.10.1.30542|2026-09-15|**_5.11.0_** (2026-11-09)|
 |Unitron (Vista) Aura:fit|Please refer to [How-To document](Cust_aurafit)|-|5.11.0 (2026-11-09)|
-|Unitron Aura:fit Relate|Please refer to [How-To document](Cust_aurafit)|-|5.10.1 (2026-08-25)|
+|Unitron Aura:fit Relate|Please refer to [How-To document](Cust_aurafit)|-|5.11 (2026-11-30)|
 |Unitron Aura:fit AudioNova|Please refer to [How-To document](Cust_aurafit)|-|5.11 (2026-11-19)|
 |Unitron Vista:fit|**_NOT SUPPORTED_**|-|3.7.1 (2018-12-13)|
 |Hansaton [scout](https://www.hansaton.com/en-int/professionals/support/instr.html)|5.10.1.29493|2026-09-03|5.10.1 (2026-08-21)|
