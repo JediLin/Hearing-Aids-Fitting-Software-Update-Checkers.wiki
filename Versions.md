@@ -41,7 +41,7 @@
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10106.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-25|2026.0.10106.0 (2026-08-24)|
 |Starkey [PatientBase](https://patientbase.starkeyhearingtechnologies.com)|28.1.10016.0|2026-01-27|-|
 |Audifon [Audifit](https://www.audifon.com/en/fitting/audifit/index.php)|**_NOT SUPPORTED_**|-|5.8.9 (2026-04-30)|
-|Cochlear Osia Fitting Software|**_NOT SUPPORTED_**|-|3.0.3 (2026-09-18)|
+|Cochlear Osia Fitting Software|**_NOT SUPPORTED_**|-|<ul><li>3.0.3 (2026-09-18)</li><li>2.1.9 (2026-12-03)</li></ul>|
 |Cochlear Baha Fitting Software|**_NOT SUPPORTED_**|-|<ul><li>7.0.5 (2026-11-10)</li><li>6.1.10 (2026-09-02)</li></ul>|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.2|2026-08-31|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Firmware Upgrader|<ul><li>3.7.0.0</li><li>3.6.0.0</li><li>3.5.0.0</li><li>3.3.0.0</li><li>3.1.0.92</li><li>2.24</li></ul>|2026-04-28|-|
