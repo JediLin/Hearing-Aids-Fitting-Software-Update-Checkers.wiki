@@ -31,11 +31,11 @@
 |Danavox XE BeMore|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li><li>1.18 (1.18.324.0)</li></ul>|2026-09-24|**_2.5_** (2026-11-23)|
 |Danavox Danalogic|<ul><li>2.4 Update 1 (2.4.277.0)</li><li>2.3 Update 3 (2.3.334.51)</li><li>2.2 Update 2 (2.2.209.13)</li><li>2.1 Update 2 (2.1.305.17)</li><li>2.0 Update 3 (2.0.132.26)</li></ul>|2026-09-24|**_2.5_** (2026-11-23)|
 |Danavox Aventa|3.30.3.0 (included in Danalogic 2.0~2.3)|2026-08-02|-|
-|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|10.0.5.811 (Connexx 10.0.5.37, SiFit 10.0.5.937)|2026-11-05|10.0.5.37 (2026-11-04)|
+|Signia [Connexx](https://www.signia-pro.com/en/business-support/connexx/)|10.0.6.889 (Connexx 10.0.6.41, SiFit 10.0.7.1015)|2026-12-13|10.0.5.37 (2026-11-04)|
 |Rexton [Connexx](https://www.rexton.com/en/professional/connexx/)|<ul><li>10.0.5.830 (Connexx 10.0.5.37, RexFit 10.0.5.959) (GB, US, ES, TW)</li><li>9.14.7.613 (Connexx 9.14.7.344, RexFit 9.14.5.677) (FR)</li></ul>|2026-11-05|-|
-|Audio Service Connexx|<ul><li>10.0.5.796 (Connexx 10.0.5.37, AudioFit 10.0.5.933) (GB, ES, TW)</li><li>9.14.7.602 (Connexx 9.14.7.344, AudioFit 9.14.5.695) (FR)</li></ul>|2026-11-05|-|
+|Audio Service Connexx|<ul><li>10.0.6.882 (Connexx 10.0.6.41, AudioFit 10.0.7.1015) (GB, ES, TW)</li><li>9.14.7.602 (Connexx 9.14.7.344, AudioFit 9.14.5.695) (FR)</li></ul>|2026-12-13|-|
 |A&M Connexx|10.0.5.774 (Connexx 10.0.5.37, AMFit 10.0.5.926)|2026-10-27|-|
-|Miracle-Ear Harmony II|9.14.10.316 (Harmony II 9.14.10.348, MEData 9.14.11.363)|2026-11-02|-|
+|Miracle-Ear Harmony II|10.0.5.781 (Harmony II 10.0.5.37, MEData 10.0.5.904)|2026-12-13|-|
 |Widex [Compass GPS](https://www.widexpro.com/en/business-support/compass/) and Coselgi [C-Tune II](https://www.coselgi.com/en/professionals/fitting-software/)|4.10.6454 Revision 1|2026-07-10|4.10.6451 (2026-06-18)|
 |Starkey [Pro Fit](https://www.starkeypro.com/products/other-products/software/pro-fit)|<ul><li>2026.1 (8.0.10186.0)</li><li>2026.0 (7.0.10124.0)</li></ul>|2026-10-20|2026.1.10186.0 (2026-10-19)|
 |Starkey [Inspire OS](https://www.starkeypro.com/products/other-products/software/inspire)|<ul><li>2026.0 (28.0.10106.0)</li><li>2023.1 (27.1.10074.0)</li></ul>|2026-08-25|2026.0.10106.0 (2026-08-24)|
