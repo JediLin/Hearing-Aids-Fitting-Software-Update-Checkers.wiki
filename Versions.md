@@ -1,6 +1,6 @@
 |Software|Latest Checked Versions|Checked Date|Latest [HIMSA Certified](https://www.himsa.com/products/noahlink-wireless-2/certified-noahlink-wireless-modules/) Data|
 |--------|-----------------------|------------|--------------------|
-|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|12.0.1|2026-10-23|**_12.0.2_** (2026-11-24)|
+|Phonak [Target](https://www.phonak.com/en-int/professionals/innovations/target)|12.0.2|2026-12-16|12.0.2 (2026-11-24)|
 |Phonak Target Media|12.0.0|2026-10-19|-|
 |Phonak Target Sounds|12.0|2026-10-19|-|
 |Phonak iPFG Successware|2.6e|2025-05-24|-|
@@ -45,4 +45,4 @@
 |Cochlear Baha Fitting Software|**_NOT SUPPORTED_**|-|<ul><li>7.0.5 (2026-11-10)</li><li>6.1.10 (2026-09-02)</li></ul>|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Driver|1.1.0.2|2026-08-31|-|
 |HIMSA [Noahlink Wireless](https://www.himsa.com/products/noahlink-wireless-2/) Firmware Upgrader|<ul><li>3.7.0.0</li><li>3.6.0.0</li><li>3.5.0.0</li><li>3.3.0.0</li><li>3.1.0.92</li><li>2.24</li></ul>|2026-04-28|-|
-|MedRx [Studio](https://medrx-diagnostics.com/products/studio-software)|1.4.0.42|2026-10-29|1.3 (2024-07-30)|
+|MedRx [Studio](https://medrx-diagnostics.com/products/studio-software)|1.4.0.43|2026-12-16|1.3 (2024-07-30)|
